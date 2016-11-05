@@ -1,1 +1,0 @@
-Finland server hosting
